@@ -45,7 +45,9 @@ for i = 1:maxiter
     C = Q*(B'*U);
     objective_history(i) = real(trace(V'*U) + W'*qold);
 
-    q = vecnorm(C, 2, 2)./sqrt_W;
+    % Minimize each power subproblem subject to q >= power_floor.
+    % Positive sensor-noise powers keep the candidate covariance invertible.
+    q = max(vecnorm(C, 2, 2)./sqrt_W, power_floor);
     rel_history(i) = norm(q-qold, 2)/max(norm(qold, 2), eps);
     if rel_history(i) < eta
         converged = true;
