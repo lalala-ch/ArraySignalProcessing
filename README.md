@@ -29,7 +29,7 @@ ArraySignalProcessing/
 | Notebook | Algorithms and topics |
 | --- | --- |
 | [Classical_NB_Doa.ipynb](narrowband%20DOA%20estimation/Classical_NB_Doa.ipynb) | Bartlett, Capon, and FFT spatial spectrum estimation; MUSIC, FFT-accelerated MUSIC, LS-ESPRIT, and TLS-ESPRIT; deterministic maximum likelihood (DML) estimation using alternating projection, Gauss–Newton, and EM |
-| [SparsityBased_NB_Doa.ipynb](narrowband%20DOA%20estimation/SparsityBased_NB_Doa.ipynb) | OMP and CoSaMP; FISTA and ADMM for group-sparse optimization; ℓ1-SVD; FOCUSS; SPICE sparse covariance fitting; multisnapshot EM-SBL with a full spatial-spectrum plot |
+| [SparsityBased_NB_Doa.ipynb](narrowband%20DOA%20estimation/SparsityBased_NB_Doa.ipynb) | OMP and CoSaMP; FISTA and ADMM for group-sparse optimization; ℓ1-SVD; FOCUSS; SPICE sparse covariance fitting; multisnapshot EM-SBL with a full spatial-spectrum plot and OGSBI |
 
 Standalone solver functions are located alongside the notebooks:
 
